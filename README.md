@@ -65,11 +65,9 @@ No installation or build step is needed.
 - This is a small practice project built while learning DOM manipulation and event handling in JavaScript.
 - The game starts/restarts only via a keyboard key press, so it is not yet playable on touch-only devices.
 - There is no sound, and the score is not saved between sessions.
-- Known issue: the random color selection in `app.js` currently draws from the first three pads only, so the purple pad is clickable but is never chosen as part of the game's sequence.
 
 ## Future Improvements
 
-- Fix the random selection so all four pads can appear in the sequence
 - Add a start button so the game works on touch devices
 - Add sound effects for each pad
 - Save and display a best score using `localStorage`
